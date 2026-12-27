@@ -1,2 +1,5 @@
-# netquest
-NetQuest Cameroon: beginner networking game for Debrotech students (invite code required)
+# Packet Safari
+
+Beginner networking game for Debrotech students: https://alogeallen.github.io/netquest/
+
+Ask your instructor for the invite code.
